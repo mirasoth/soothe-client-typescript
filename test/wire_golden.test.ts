@@ -12,7 +12,7 @@ import { fileURLToPath } from "node:url";
 import { describe, expect, it } from "vitest";
 import { decodeMessage, encodeMessage, splitWirePayload } from "../src/protocol.js";
 
-const FIXTURE_SHA256 = "38904a5672882b345a3f9786566893220e1e37da51336df22301ade30b5a6cef";
+const FIXTURE_SHA256 = "fa5da84eea8d5f96ab92e95a18f3f6d36bfb59f91203abdda85f47744bd0d05c";
 
 const fixturePath = fileURLToPath(new URL("../tests/fixtures/wire_golden.json", import.meta.url));
 const fixtureRaw = readFileSync(fixturePath, "utf-8");

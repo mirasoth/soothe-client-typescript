@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.5.18] - 2026-12-06
+
+### Changed
+- Wire-golden fixture refreshed with the host's new optional card fields: `step_context_pct` (thread context-window fraction), `cognition_plan_last_message` (step-completion last agent message), and `step_reason` (`tool_budget_exhausted` diagnostic) on `STEP_PROGRESS`/`COGNITION_REASON` cards; fixture sha256 pin updated.
+- `CLIENT_VERSION` bumped to `0.5.18`.
+
 ## [0.5.16] - 2026-11-24
 
 ### Changed
